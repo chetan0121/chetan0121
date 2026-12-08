@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Chetan Prajapati 👋</h1>
 
 <p align="center">
-  <strong> Software Engineer </strong>
+  <strong> Software Developer </strong>
 </p>
 
 <p align="center">
